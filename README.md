@@ -1,5 +1,8 @@
 # My Drama — Avaliador de Doramas, Animes, Manhwas & Mangás | Asian Drama, Anime & Manhwa Tracker
 
+🌐 **Acesso Online (Cloudflare Workers — com Leitor Integrado de Capítulos):** https://my-drama.mabianchini.workers.dev  
+📄 **Espelho Estático (GitHub Pages):** https://mabianchini.github.io/my-drama/
+
 [Português (PT-BR)](#-português-pt-br) · [English (EN)](#-english-en)
 
 ---
@@ -31,8 +34,9 @@ python server.py
 
 Depois abra no navegador: `http://localhost:8080`
 
-### Modo estático (GitHub Pages)
-O arquivo `index.html` funciona diretamente no **GitHub Pages** sem backend: os plugins AniList, Jikan, TVMaze e TMDB funcionam direto no navegador, e o plugin MangaDex oferece busca e links diretos de leitura (quando fora do servidor local).
+### Modo estático (GitHub Pages) e Deploy na Cloudflare (Workers)
+- **Cloudflare Workers (`src/worker.js`):** serve todo o frontend estático + proxy streaming seguro (`/api/mangadex/*`) com leitor integrado funcionando diretamente na nuvem (`https://my-drama.mabianchini.workers.dev`), pronto para vincular um domínio personalizado em **Workers & Pages → my-drama → Settings → Domains & Routes**.
+- **GitHub Pages:** `index.html` funciona diretamente sem backend (AniList, Jikan, Kitsu, MangaUpdates, TVMaze e TMDB rodam direto no navegador).
 
 ### Testes automatizados
 ```bash
@@ -72,8 +76,9 @@ python server.py
 
 Then open: `http://localhost:8080`
 
-### Static Hosting (GitHub Pages)
-`index.html` runs natively on **GitHub Pages**: AniList, Jikan, TVMaze, and TMDB plugins work directly in the browser, while MangaDex gracefully links to official/MangaDex chapter readers when no local proxy is running.
+### Static Hosting (GitHub Pages) & Cloudflare Workers Deploy
+- **Cloudflare Workers (`src/worker.js`):** serves all static assets + an SSRF-safe streaming proxy (`/api/mangadex/*`) so the built-in chapter reader works directly online (`https://my-drama.mabianchini.workers.dev`), ready to attach any custom domain under **Workers & Pages → my-drama → Settings → Domains & Routes**.
+- **GitHub Pages:** `index.html` runs natively with zero backend (AniList, Jikan, Kitsu, MangaUpdates, TVMaze, and TMDB run directly in the browser).
 
 ### Automated Tests
 ```bash

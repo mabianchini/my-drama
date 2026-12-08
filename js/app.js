@@ -28,6 +28,7 @@
   const ui = {
     tab: "discover", // "discover" | "recommendations" | "mylist" | "plugins"
     category: "",
+    country: "",
     search: "",
     sort: "featured",
     listSubTab: "wishlist", // "wishlist" | "watching" | "completed" | "favorites"
@@ -119,10 +120,21 @@
     return item.communityScore || 0;
   }
 
+  function matchCountry(item, filterCode) {
+    if (!filterCode) return true;
+    const raw = `${pickLang(item.country, "pt")} ${pickLang(item.country, "en")}`.toLowerCase();
+    if (filterCode === "KR") return raw.includes("coreia") || raw.includes("korea");
+    if (filterCode === "JP") return raw.includes("japão") || raw.includes("japan");
+    if (filterCode === "CN") return raw.includes("china") || raw.includes("taiwan") || raw.includes("hong kong");
+    if (filterCode === "TH") return raw.includes("tailândia") || raw.includes("thailand");
+    return true;
+  }
+
   function filterAndSortTitles(listItems) {
     const q = ui.search.trim().toLowerCase();
     const filtered = listItems.filter((item) => {
       if (ui.category && item.category !== ui.category) return false;
+      if (!matchCountry(item, ui.country)) return false;
       if (!q) return true;
       const haystack = [
         pickLang(item.title, "pt"),
@@ -278,6 +290,7 @@
     );
 
     document.getElementById("btn-add").textContent = t("btnAddTitle");
+    document.getElementById("btn-surprise").textContent = t("btnSurpriseMe");
 
     const filtersBar = document.getElementById("filters-bar");
     filtersBar.hidden = ui.tab === "recommendations" || ui.tab === "plugins";
@@ -285,6 +298,16 @@
     const searchInput = document.getElementById("search-input");
     searchInput.placeholder = t("searchPlaceholder");
     if (searchInput.value !== ui.search) searchInput.value = ui.search;
+
+    const countrySelect = document.getElementById("country-select");
+    countrySelect.replaceChildren(
+      el("option", { value: "", textContent: t("countryAll") }),
+      el("option", { value: "KR", textContent: `🇰🇷 ${t("countryKR")}` }),
+      el("option", { value: "JP", textContent: `🇯🇵 ${t("countryJP")}` }),
+      el("option", { value: "CN", textContent: `🇨🇳 ${t("countryCN")}` }),
+      el("option", { value: "TH", textContent: `🇹🇭 ${t("countryTH")}` })
+    );
+    countrySelect.value = ui.country;
 
     const sortSelect = document.getElementById("sort-select");
     sortSelect.replaceChildren(
@@ -765,6 +788,11 @@
 
     const genres = pickLangList(item.genres);
     const links = (item.links || []).filter((l) => plugins.safeUrl(l.url));
+    const hasMdl = links.some((l) => l.label.toLowerCase().includes("mydramalist"));
+    if (item.category === "dorama" && !hasMdl) {
+      const q = encodeURIComponent(pickLang(item.title, "en") || pickLang(item.title, "pt"));
+      links.push({ label: "MyDramaList", url: `https://mydramalist.com/search?q=${q}` });
+    }
     const canRead = Boolean(item.mangadexId) || isReadableCategory(item.category);
 
     const content = el(
@@ -992,8 +1020,21 @@
       render();
     };
     document.getElementById("btn-add").onclick = openAddTitleModal;
+    document.getElementById("btn-surprise").onclick = () => {
+      const pool = filterAndSortTitles(Object.values(store.getAllTitles()));
+      if (!pool.length) {
+        showToast(t("surpriseEmpty"));
+        return;
+      }
+      const chosen = pool[Math.floor(Math.random() * pool.length)];
+      openDetailModal(chosen.id);
+    };
     document.getElementById("search-input").oninput = (e) => {
       ui.search = e.target.value;
+      render();
+    };
+    document.getElementById("country-select").onchange = (e) => {
+      ui.country = e.target.value;
       render();
     };
     document.getElementById("sort-select").onchange = (e) => {

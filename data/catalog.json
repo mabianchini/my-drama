@@ -447,5 +447,385 @@
       { "label": "Bilibili Comics", "url": "https://www.bilibilicomics.com/" },
       { "label": "MangaDex", "url": "https://mangadex.org/title/6702b8fd-2b11-466c-9fd7-1d96361b874d" }
     ]
+  },
+  {
+    "id": "kdrama-vincenzo",
+    "title": { "pt": "Vincenzo", "en": "Vincenzo" },
+    "originalTitle": "빈센조",
+    "category": "dorama",
+    "country": { "pt": "Coreia do Sul", "en": "South Korea" },
+    "year": 2021,
+    "status": "completed",
+    "totalUnits": 20,
+    "genres": {
+      "pt": ["Crime", "Comédia Sombria", "Ação", "Drama"],
+      "en": ["Crime", "Dark Comedy", "Action", "Drama"]
+    },
+    "creator": "Song Joong-ki, Jeon Yeo-been, Ok Taec-yeon · tvN",
+    "synopsis": {
+      "pt": "Um advogado e consigliere da máfia italiana retorna à Coreia do Sul e une forças com uma advogada destemida para derrubar um conglomerado corrupto usando métodos nada convencionais.",
+      "en": "A Korean-Italian mafia consigliere returns to South Korea and teams up with a sharp-tongued lawyer to bring down a ruthless conglomerate using his own brand of justice."
+    },
+    "coverUrl": "https://static.tvmaze.com/uploads/images/original_untouched/481/1202670.jpg",
+    "communityScore": 4.8,
+    "links": [
+      { "label": "Netflix", "url": "https://www.netflix.com/title/81365087" },
+      { "label": "MyDramaList", "url": "https://mydramalist.com/61371-vincenzo" }
+    ]
+  },
+  {
+    "id": "kdrama-business-proposal",
+    "title": { "pt": "Pretendente Surpresa", "en": "Business Proposal" },
+    "originalTitle": "사내맞선",
+    "category": "dorama",
+    "country": { "pt": "Coreia do Sul", "en": "South Korea" },
+    "year": 2022,
+    "status": "completed",
+    "totalUnits": 12,
+    "genres": {
+      "pt": ["Comédia Romântica", "Escritório", "Drama"],
+      "en": ["Rom-Com", "Workplace", "Drama"]
+    },
+    "creator": "Ahn Hyo-seop, Kim Se-jeong, Kim Min-kyu, Seol In-ah · SBS",
+    "synopsis": {
+      "pt": "Shin Ha-ri vai a um encontro às cegas no lugar da melhor amiga para espantar o pretendente — só para descobrir que ele é o CEO perfeccionista da empresa onde ela trabalha.",
+      "en": "Shin Ha-ri goes on a blind date disguised as her best friend to scare off the suitor — only to discover he is the perfectionist CEO of her own company."
+    },
+    "coverUrl": "https://static.tvmaze.com/uploads/images/original_untouched/394/986401.jpg",
+    "communityScore": 4.8,
+    "links": [
+      { "label": "Netflix", "url": "https://www.netflix.com/title/81509440" },
+      { "label": "MyDramaList", "url": "https://mydramalist.com/693591-in-house-confrontation" }
+    ]
+  },
+  {
+    "id": "kdrama-queen-of-tears",
+    "title": { "pt": "Rainha das Lágrimas", "en": "Queen of Tears" },
+    "originalTitle": "눈물의 여왕",
+    "category": "dorama",
+    "country": { "pt": "Coreia do Sul", "en": "South Korea" },
+    "year": 2024,
+    "status": "completed",
+    "totalUnits": 16,
+    "genres": {
+      "pt": ["Romance", "Melodrama", "Comédia"],
+      "en": ["Romance", "Melodrama", "Comedy"]
+    },
+    "creator": "Kim Soo-hyun, Kim Ji-won · tvN",
+    "synopsis": {
+      "pt": "A herdeira das lojas de departamento Queens e o diretor jurídico vindo do interior enfrentam uma crise profunda no casamento até que uma reviravolta inesperada faz o amor renascer.",
+      "en": "The heiress of the Queens department store empire and her small-town legal director husband navigate a rocky marriage crisis until an unexpected turn rekindles their love."
+    },
+    "coverUrl": "https://static.tvmaze.com/uploads/images/original_untouched/507/1269260.jpg",
+    "communityScore": 4.8,
+    "links": [
+      { "label": "Netflix", "url": "https://www.netflix.com/title/81707950" },
+      { "label": "MyDramaList", "url": "https://mydramalist.com/725367-queen-of-tears" }
+    ]
+  },
+  {
+    "id": "kdrama-strong-woman",
+    "title": { "pt": "Mulher Forte Do Bong-soon", "en": "Strong Woman Do Bong-soon" },
+    "originalTitle": "힘쎈여자 도봉순",
+    "category": "dorama",
+    "country": { "pt": "Coreia do Sul", "en": "South Korea" },
+    "year": 2017,
+    "status": "completed",
+    "totalUnits": 16,
+    "genres": {
+      "pt": ["Comédia Romântica", "Fantasia", "Ação"],
+      "en": ["Rom-Com", "Fantasy", "Action"]
+    },
+    "creator": "Park Bo-young, Park Hyung-sik, Ji Soo · JTBC",
+    "synopsis": {
+      "pt": "Nascida com força sobre-humana herdada pelas mulheres de sua família, Do Bong-soon é contratada como guarda-costas do excêntrico CEO de uma empresa de jogos enquanto um mistério ronda seu bairro.",
+      "en": "Born with superhuman strength passed down through the women in her family, Do Bong-soon is hired as the bodyguard of an eccentric gaming CEO while a mystery unfolds in her neighborhood."
+    },
+    "coverUrl": "https://static.tvmaze.com/uploads/images/original_untouched/532/1331189.jpg",
+    "communityScore": 4.8,
+    "links": [
+      { "label": "Viki", "url": "https://www.viki.com/tv/32311c-strong-woman-do-bong-soon" },
+      { "label": "MyDramaList", "url": "https://mydramalist.com/18894-strong-woman-do-bong-soon" }
+    ]
+  },
+  {
+    "id": "cdrama-fairy-devil",
+    "title": { "pt": "Amor Entre Fada e Demônio", "en": "Love Between Fairy and Devil" },
+    "originalTitle": "苍兰诀",
+    "category": "dorama",
+    "country": { "pt": "China", "en": "China" },
+    "year": 2022,
+    "status": "completed",
+    "totalUnits": 36,
+    "genres": {
+      "pt": ["Xianxia", "Fantasia", "Romance"],
+      "en": ["Xianxia", "Fantasy", "Romance"]
+    },
+    "creator": "Esther Yu, Dylan Wang · iQIYI",
+    "synopsis": {
+      "pt": "Uma jovem fada das orquídeas liberta acidentalmente Dongfang Qingcang, o temido soberano da Tribo da Lua, e uma maldição antiga passa a ligar os sentimentos e destinos de ambos.",
+      "en": "A gentle orchid fairy accidentally frees Dongfang Qingcang, the feared Moon Supreme, binding their emotions and fates together through an ancient spell."
+    },
+    "coverUrl": "https://static.tvmaze.com/uploads/images/original_untouched/418/1045751.jpg",
+    "communityScore": 4.9,
+    "links": [
+      { "label": "Viki", "url": "https://www.viki.com/tv/37721c-love-between-fairy-and-devil" },
+      { "label": "Netflix", "url": "https://www.netflix.com/title/81624794" }
+    ]
+  },
+  {
+    "id": "thaidrama-f4",
+    "title": { "pt": "F4 Thailand: Boys Over Flowers", "en": "F4 Thailand: Boys Over Flowers" },
+    "originalTitle": "หัวใจรักสี่ดวงดาว",
+    "category": "dorama",
+    "country": { "pt": "Tailândia", "en": "Thailand" },
+    "year": 2021,
+    "status": "completed",
+    "totalUnits": 16,
+    "genres": {
+      "pt": ["Romance", "Juventude", "Drama"],
+      "en": ["Romance", "Youth", "Drama"]
+    },
+    "creator": "Tu Tontawan, Bright Vachirawit, Dew, Win, Nani · GMMTV",
+    "synopsis": {
+      "pt": "Gorya, bolsista de família simples em um colégio de elite, enfrenta o temido grupo F4 liderado por Thyme, transformando rivalidade em uma intensa história de coragem e amor.",
+      "en": "Gorya, a scholarship student at an elite high school, stands up to the powerful F4 clique led by Thyme, turning fierce rivalry into a moving story of courage and love."
+    },
+    "coverUrl": "https://static.tvmaze.com/uploads/images/original_untouched/380/950424.jpg",
+    "communityScore": 4.7,
+    "links": [
+      { "label": "Viki", "url": "https://www.viki.com/tv/38282c-f4-thailand-boys-over-flowers" },
+      { "label": "MyDramaList", "url": "https://mydramalist.com/50983-f4-thailand" }
+    ]
+  },
+  {
+    "id": "thaidrama-2gether",
+    "title": { "pt": "2gether: The Series", "en": "2gether: The Series" },
+    "originalTitle": "เพราะเราคู่กัน",
+    "category": "dorama",
+    "country": { "pt": "Tailândia", "en": "Thailand" },
+    "year": 2020,
+    "status": "completed",
+    "totalUnits": 13,
+    "genres": {
+      "pt": ["Comédia Romântica", "Música", "Universitário"],
+      "en": ["Rom-Com", "Music", "College"]
+    },
+    "creator": "Bright Vachirawit, Win Metawin · GMMTV",
+    "synopsis": {
+      "pt": "Para despistar um admirador insistente na faculdade, Tine pede ao guitarrista popular Sarawat que finja ser seu namorado — mas a encenação rapidamente se torna sentimento real.",
+      "en": "To shake off an overly persistent admirer at university, Tine convinces popular guitarist Sarawat to pretend to be his boyfriend — until fake feelings turn wonderfully real."
+    },
+    "coverUrl": "https://static.tvmaze.com/uploads/images/original_untouched/266/666645.jpg",
+    "communityScore": 4.7,
+    "links": [
+      { "label": "YouTube (GMMTV)", "url": "https://www.youtube.com/@gmmtv" },
+      { "label": "MyDramaList", "url": "https://mydramalist.com/51875-2gether-the-series" }
+    ]
+  },
+  {
+    "id": "anime-demon-slayer",
+    "title": { "pt": "Demon Slayer: Kimetsu no Yaiba", "en": "Demon Slayer: Kimetsu no Yaiba" },
+    "originalTitle": "鬼滅の刃",
+    "category": "anime",
+    "country": { "pt": "Japão", "en": "Japan" },
+    "year": 2019,
+    "status": "ongoing",
+    "totalUnits": 63,
+    "genres": {
+      "pt": ["Ação", "Fantasia", "Histórico"],
+      "en": ["Action", "Fantasy", "Historical"]
+    },
+    "creator": "ufotable · Koyoharu Gotouge",
+    "synopsis": {
+      "pt": "Após sua família ser atacada por onis e sua irmã Nezuko ser transformada em demônio, Tanjiro Kamado ingressa no Esquadrão de Caçadores de Demônios em busca de uma cura.",
+      "en": "After his family is attacked by demons and his sister Nezuko is turned into one, Tanjiro Kamado joins the Demon Slayer Corps in search of a cure."
+    },
+    "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx101922-WBsBl0ClmgYL.jpg",
+    "communityScore": 4.8,
+    "links": [
+      { "label": "Crunchyroll", "url": "https://www.crunchyroll.com/series/GY5P48XEY/demon-slayer-kimetsu-no-yaiba" },
+      { "label": "AniList", "url": "https://anilist.co/anime/101922" }
+    ]
+  },
+  {
+    "id": "anime-spy-x-family",
+    "title": { "pt": "SPY x FAMILY", "en": "SPY x FAMILY" },
+    "originalTitle": "スパイファミリー",
+    "category": "anime",
+    "country": { "pt": "Japão", "en": "Japan" },
+    "year": 2022,
+    "status": "ongoing",
+    "totalUnits": 37,
+    "genres": {
+      "pt": ["Comédia", "Ação", "Slice of Life"],
+      "en": ["Comedy", "Action", "Slice of Life"]
+    },
+    "creator": "WIT STUDIO & CloverWorks · Tatsuya Endo",
+    "synopsis": {
+      "pt": "Um espião mestre, uma assassina profissional e uma garotinha telepata formam uma família de fachada hilária e surpreendentemente afetuosa para manter a paz entre duas nações.",
+      "en": "A master spy, a deadly assassin, and a telepathic little girl form a hilarious yet deeply heartwarming fake family to preserve peace between rival nations."
+    },
+    "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx140960-Kb6R5nYQfjmP.jpg",
+    "communityScore": 4.8,
+    "links": [
+      { "label": "Crunchyroll", "url": "https://www.crunchyroll.com/series/G4PH0WXVJ/spy-x-family" },
+      { "label": "AniList", "url": "https://anilist.co/anime/140960" }
+    ]
+  },
+  {
+    "id": "anime-violet-evergarden",
+    "title": { "pt": "Violet Evergarden", "en": "Violet Evergarden" },
+    "originalTitle": "ヴァイオレット・エヴァーガーデン",
+    "category": "anime",
+    "country": { "pt": "Japão", "en": "Japan" },
+    "year": 2018,
+    "status": "completed",
+    "totalUnits": 13,
+    "genres": {
+      "pt": ["Drama", "Fantasia", "Slice of Life"],
+      "en": ["Drama", "Fantasy", "Slice of Life"]
+    },
+    "creator": "Kyoto Animation · Kana Akatsuki",
+    "synopsis": {
+      "pt": "Após o fim da guerra, a jovem ex-soldado Violet passa a trabalhar escrevendo cartas para outras pessoas enquanto tenta compreender o verdadeiro significado das palavras “Eu te amo”.",
+      "en": "After the war ends, former soldier Violet becomes an Auto Memory Doll writing letters for others as she searches for the true meaning of the words “I love you.”"
+    },
+    "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx21827-ubzq619ZA2E9.png",
+    "communityScore": 4.9,
+    "links": [
+      { "label": "Netflix", "url": "https://www.netflix.com/title/80182123" },
+      { "label": "AniList", "url": "https://anilist.co/anime/21827" }
+    ]
+  },
+  {
+    "id": "manhwa-eleceed",
+    "title": { "pt": "Eleceed", "en": "Eleceed" },
+    "originalTitle": "일렉시드",
+    "category": "manhwa",
+    "country": { "pt": "Coreia do Sul", "en": "South Korea" },
+    "year": 2018,
+    "status": "ongoing",
+    "totalUnits": 330,
+    "genres": {
+      "pt": ["Ação", "Comédia", "Sobrenatural"],
+      "en": ["Action", "Comedy", "Supernatural"]
+    },
+    "creator": "Son Jeho · ZHENA",
+    "synopsis": {
+      "pt": "Jiwoo, um jovem bondoso com reflexos sobre-humanos, resgata um gato gordinho de rua — sem saber que ele é Kayden, um dos despertados mais poderosos do mundo escondido em corpo felino.",
+      "en": "Kind-hearted Jiwoo, who possesses lightning-fast reflexes, rescues a chubby stray cat — unaware he is actually Kayden, one of the world's strongest awakened ones hiding in feline form."
+    },
+    "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx106929-flAUvHZDUz5v.jpg",
+    "mangadexId": "7e544761-7d3d-4fce-8137-719814d7d138",
+    "communityScore": 4.9,
+    "links": [
+      { "label": "WEBTOON", "url": "https://www.webtoons.com/en/action/eleceed/list?title_no=1571" },
+      { "label": "MangaDex", "url": "https://mangadex.org/title/7e544761-7d3d-4fce-8137-719814d7d138" }
+    ]
+  },
+  {
+    "id": "manhwa-tower-of-god",
+    "title": { "pt": "Torre de Deus (Tower of God)", "en": "Tower of God" },
+    "originalTitle": "신의 탑",
+    "category": "manhwa",
+    "country": { "pt": "Coreia do Sul", "en": "South Korea" },
+    "year": 2010,
+    "status": "ongoing",
+    "totalUnits": 650,
+    "genres": {
+      "pt": ["Fantasia", "Aventura", "Mistério", "Ação"],
+      "en": ["Fantasy", "Adventure", "Mystery", "Action"]
+    },
+    "creator": "SIU",
+    "synopsis": {
+      "pt": "Riqueza, glória, poder ou vingança: tudo espera no topo da misteriosa Torre. Para reencontrar sua única amiga Rachel, o jovem Bam adentra os andares letais e repletos de testes.",
+      "en": "Wealth, glory, power, or revenge — whatever you desire lies at the top of the Tower. To reunite with his only friend Rachel, Bam enters its perilous floors and deadly trials."
+    },
+    "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx85143-23oup3ETbFJk.jpg",
+    "mangadexId": "c31927b3-8666-4e1f-a44d-319f3cec77df",
+    "communityScore": 4.8,
+    "links": [
+      { "label": "WEBTOON", "url": "https://www.webtoons.com/en/fantasy/tower-of-god/list?title_no=95" },
+      { "label": "MangaDex", "url": "https://mangadex.org/title/c31927b3-8666-4e1f-a44d-319f3cec77df" }
+    ]
+  },
+  {
+    "id": "manhwa-true-beauty",
+    "title": { "pt": "Beleza Verdadeira (True Beauty)", "en": "True Beauty" },
+    "originalTitle": "여신강림",
+    "category": "manhwa",
+    "country": { "pt": "Coreia do Sul", "en": "South Korea" },
+    "year": 2018,
+    "status": "completed",
+    "totalUnits": 223,
+    "genres": {
+      "pt": ["Romance", "Comédia", "Drama", "Escolar"],
+      "en": ["Romance", "Comedy", "Drama", "School"]
+    },
+    "creator": "Yaongyi",
+    "synopsis": {
+      "pt": "Após dominar a arte da maquiagem, Jugyeong se torna a garota mais admirada da nova escola, mas vive dividida entre manter seu segredo e os sentimentos por Suho e Seojun.",
+      "en": "After mastering the art of makeup, Jugyeong becomes the admired beauty at her new school while juggling her secret bare face and a heartfelt love triangle with Suho and Seojun."
+    },
+    "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx103995-eE7WHxOy77TB.jpg",
+    "mangadexId": "51a0cd0c-3254-47f0-a7fd-4b9bb178f813",
+    "communityScore": 4.7,
+    "links": [
+      { "label": "WEBTOON", "url": "https://www.webtoons.com/en/romance/truebeauty/list?title_no=1436" },
+      { "label": "MangaDex", "url": "https://mangadex.org/title/51a0cd0c-3254-47f0-a7fd-4b9bb178f813" }
+    ]
+  },
+  {
+    "id": "manhwa-villains-destined-to-die",
+    "title": { "pt": "Vilões Estão Destinados a Morrer", "en": "Villains Are Destined to Die" },
+    "originalTitle": "악역의 엔딩은 죽음뿐",
+    "category": "manhwa",
+    "country": { "pt": "Coreia do Sul", "en": "South Korea" },
+    "year": 2020,
+    "status": "ongoing",
+    "totalUnits": 165,
+    "genres": {
+      "pt": ["Fantasia", "Isekai", "Romance", "Drama"],
+      "en": ["Fantasy", "Isekai", "Romance", "Drama"]
+    },
+    "creator": "Gwon Gyeoeul · SUOL",
+    "synopsis": {
+      "pt": "Presa no modo difícil de um jogo otome como a vilã Penelope Eckart, ela precisa conquistar a afinidade de um dos cinco protagonistas antes que a heroína original retorne e sele seu destino.",
+      "en": "Trapped in the hard mode of an otome game as villainess Penelope Eckart, she must raise one of the five male leads' affection before the original heroine returns and seals her fate."
+    },
+    "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx118408-zZuOINqjBZYn.jpg",
+    "mangadexId": "73fe02d8-e892-4373-8179-15c79f426083",
+    "communityScore": 4.9,
+    "links": [
+      { "label": "Tapas", "url": "https://tapas.io/series/villains-are-destined-to-die/info" },
+      { "label": "MangaDex", "url": "https://mangadex.org/title/73fe02d8-e892-4373-8179-15c79f426083" }
+    ]
+  },
+  {
+    "id": "manga-yona",
+    "title": { "pt": "Yona of the Dawn (Akatsuki no Yona)", "en": "Yona of the Dawn" },
+    "originalTitle": "暁のヨナ",
+    "category": "manga",
+    "country": { "pt": "Japão", "en": "Japan" },
+    "year": 2009,
+    "status": "ongoing",
+    "totalUnits": 265,
+    "genres": {
+      "pt": ["Aventura", "Fantasia", "Romance", "Histórico"],
+      "en": ["Adventure", "Fantasy", "Romance", "Historical"]
+    },
+    "creator": "Mizuho Kusanagi",
+    "synopsis": {
+      "pt": "Expulsa do castelo após uma traição trágica, a princesa Yona foge ao lado de seu leal guarda-costas Hak e parte em busca dos quatro dragões lendários para proteger seu reino.",
+      "en": "Forced to flee her castle after a heartbreaking betrayal, Princess Yona escapes with her fiercely loyal bodyguard Hak to seek out the four legendary dragons and reclaim her kingdom."
+    },
+    "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx51525-wZ1AjkbXrKns.png",
+    "mangadexId": "3bb0279f-a01d-4aa4-93e4-305800f4b83e",
+    "communityScore": 4.9,
+    "links": [
+      { "label": "VIZ Media", "url": "https://www.viz.com/yona-of-the-dawn" },
+      { "label": "MangaDex", "url": "https://mangadex.org/title/3bb0279f-a01d-4aa4-93e4-305800f4b83e" }
+    ]
   }
 ]

@@ -37,11 +37,15 @@
 
     <nav class="linha topbar" aria-label="Main navigation">
       <div class="linha" id="nav-tabs"></div>
-      <button type="button" class="principal" id="btn-add">+ Adicionar título</button>
+      <div class="linha">
+        <button type="button" class="suave" id="btn-surprise">🎲 Surpreenda-me</button>
+        <button type="button" class="principal" id="btn-add">+ Adicionar título</button>
+      </div>
     </nav>
 
     <section class="filters-bar" id="filters-bar" aria-label="Search and filters">
       <input class="busca" id="search-input" type="search" placeholder="Buscar…">
+      <select class="sort-select" id="country-select" aria-label="Country"></select>
       <select class="sort-select" id="sort-select" aria-label="Sort"></select>
       <div class="linha" id="category-pills"></div>
     </section>
@@ -59,6 +63,8 @@
   <script src="js/plugins/registry.js"></script>
   <script src="js/plugins/anilist.js"></script>
   <script src="js/plugins/jikan.js"></script>
+  <script src="js/plugins/kitsu.js"></script>
+  <script src="js/plugins/mangaupdates.js"></script>
   <script src="js/plugins/tvmaze.js"></script>
   <script src="js/plugins/tmdb.js"></script>
   <script src="js/plugins/mangadex.js"></script>

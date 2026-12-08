@@ -17,7 +17,7 @@ class TestCatalogAndI18n(unittest.TestCase):
         catalog_path = ROOT / "data" / "catalog.json"
         self.assertTrue(catalog_path.is_file())
         items = json.loads(catalog_path.read_text(encoding="utf-8"))
-        self.assertGreaterEqual(len(items), 15)
+        self.assertGreaterEqual(len(items), 30)
 
         valid_cats = {"dorama", "anime", "manhwa", "manga", "manhua"}
         seen_ids = set()
@@ -49,7 +49,9 @@ class TestCatalogAndI18n(unittest.TestCase):
         html = (ROOT / "index.html").read_text(encoding="utf-8")
         scripts = re.findall(r'<script src="([^"]+)"', html)
         styles = re.findall(r'<link rel="stylesheet" href="([^"]+)"', html)
-        self.assertGreaterEqual(len(scripts), 8)
+        self.assertGreaterEqual(len(scripts), 10)
+        for expected in ("js/plugins/kitsu.js", "js/plugins/mangaupdates.js"):
+            self.assertIn(expected, scripts)
         for asset in scripts + styles:
             if asset.startswith("http"):
                 continue

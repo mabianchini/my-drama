@@ -1,0 +1,21 @@
+# Local & OS files
+__pycache__/
+*.py[cod]
+*.pyo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local user data & secrets
+data/user_library.json
+.env
+.env.local
+
+# Original installer archive, local agent skill bundle & legacy draft kept locally
+ai-squad-sdd-v3.0.0-antigravity.zip
+.agents/
+AI-SQUAD-SDD-ANTIGRAVITY.md
+CANDIDATE-NOTICE.md
+RELEASE-STATUS.md
+my_drama.html
+my_drama.md

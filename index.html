@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>My Drama — Doramas, Animes, Manhwas &amp; Mangás</title>
+  <meta name="description" content="Avalie, indique, organize sua lista de desejos e leia obras asiáticas (doramas, animes, manhwas e mangás) com plugins ao vivo. Rate, recommend, wishlist, and read Asian dramas, anime, manhwa &amp; manga.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&family=Nunito:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="app">
+    <header class="hero">
+      <i class="lua" aria-hidden="true"></i>
+      <i class="petala" aria-hidden="true" style="right:165px;top:24px;transform:rotate(25deg)"></i>
+      <i class="petala" aria-hidden="true" style="right:104px;top:94px;transform:rotate(-38deg)"></i>
+      <i class="petala" aria-hidden="true" style="right:230px;bottom:20px;transform:rotate(12deg)"></i>
+      <span class="kana" aria-hidden="true">ドラマ</span>
+
+      <div class="hero-top">
+        <div>
+          <h1 id="hero-title">My Drama</h1>
+          <p class="hero-sub" id="hero-sub"></p>
+        </div>
+        <div class="hero-controls">
+          <button type="button" id="btn-lang" aria-label="Switch language PT/EN">🇧🇷 PT → EN</button>
+          <button type="button" id="btn-theme" aria-label="Toggle theme">🌙 Modo Escuro</button>
+        </div>
+      </div>
+
+      <div class="hero-stats" id="hero-stats"></div>
+    </header>
+
+    <div class="server-banner" id="server-banner" role="status"></div>
+
+    <nav class="linha topbar" aria-label="Main navigation">
+      <div class="linha" id="nav-tabs"></div>
+      <button type="button" class="principal" id="btn-add">+ Adicionar título</button>
+    </nav>
+
+    <section class="filters-bar" id="filters-bar" aria-label="Search and filters">
+      <input class="busca" id="search-input" type="search" placeholder="Buscar…">
+      <select class="sort-select" id="sort-select" aria-label="Sort"></select>
+      <div class="linha" id="category-pills"></div>
+    </section>
+
+    <main id="main-content" aria-live="polite"></main>
+  </div>
+
+  <dialog id="detail-dialog" aria-modal="true"></dialog>
+  <dialog id="reader-dialog" class="reader-dialog" aria-modal="true"></dialog>
+  <div class="toast" id="toast" role="status" hidden></div>
+  <input type="file" id="backup-file-input" accept="application/json" hidden>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/plugins/registry.js"></script>
+  <script src="js/plugins/anilist.js"></script>
+  <script src="js/plugins/jikan.js"></script>
+  <script src="js/plugins/tvmaze.js"></script>
+  <script src="js/plugins/tmdb.js"></script>
+  <script src="js/plugins/mangadex.js"></script>
+  <script src="js/reader.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

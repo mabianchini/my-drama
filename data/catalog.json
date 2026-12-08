@@ -1,0 +1,451 @@
+[
+  {
+    "id": "kdrama-goblin",
+    "title": { "pt": "Goblin: O Grande e Solitário Deus", "en": "Goblin: The Lonely and Great God" },
+    "originalTitle": "쓸쓸하고 찬란하神 - 도깨비",
+    "category": "dorama",
+    "country": { "pt": "Coreia do Sul", "en": "South Korea" },
+    "year": 2016,
+    "status": "completed",
+    "totalUnits": 16,
+    "genres": {
+      "pt": ["Fantasia", "Romance", "Drama"],
+      "en": ["Fantasy", "Romance", "Drama"]
+    },
+    "creator": "Gong Yoo, Kim Go-eun, Lee Dong-wook, Yoo In-na · tvN",
+    "synopsis": {
+      "pt": "Kim Shin, um general imortal amaldiçoado a viver por séculos como um Goblin, busca sua noiva humana capaz de remover a espada invisível de seu peito e finalmente lhe conceder paz — até conhecer a vibrante estudante Ji Eun-tak.",
+      "en": "Kim Shin, an immortal general cursed to live for centuries as a Goblin, searches for his human bride who can pull the invisible sword from his chest and grant him peace — until he meets the bright high-schooler Ji Eun-tak."
+    },
+    "coverUrl": "https://static.tvmaze.com/uploads/images/original_untouched/532/1330901.jpg",
+    "communityScore": 4.9,
+    "links": [
+      { "label": "Viki", "url": "https://www.viki.com/tv/31706c-guardian-the-lonely-and-great-god" },
+      { "label": "Netflix", "url": "https://www.netflix.com/search?q=Goblin" }
+    ]
+  },
+  {
+    "id": "kdrama-crash-landing",
+    "title": { "pt": "Pousando no Amor", "en": "Crash Landing on You" },
+    "originalTitle": "사랑의 불시착",
+    "category": "dorama",
+    "country": { "pt": "Coreia do Sul", "en": "South Korea" },
+    "year": 2019,
+    "status": "completed",
+    "totalUnits": 16,
+    "genres": {
+      "pt": ["Romance", "Comédia", "Drama"],
+      "en": ["Romance", "Comedy", "Drama"]
+    },
+    "creator": "Hyun Bin, Son Ye-jin, Seo Ji-hye, Kim Jung-hyun · tvN",
+    "synopsis": {
+      "pt": "Após um acidente de parapente causado por uma tempestade, uma herdeira sul-coreana cai na Coreia do Norte e é protegida em segredo por um capitão do exército íntegro e reservado.",
+      "en": "After a paragliding mishap during a sudden storm, a South Korean heiress crash-lands in North Korea and is secretly sheltered by an upright, reserved army captain."
+    },
+    "coverUrl": "https://static.tvmaze.com/uploads/images/original_untouched/235/588087.jpg",
+    "communityScore": 4.9,
+    "links": [
+      { "label": "Netflix", "url": "https://www.netflix.com/title/81159258" }
+    ]
+  },
+  {
+    "id": "kdrama-alchemy-of-souls",
+    "title": { "pt": "Alquimia das Almas", "en": "Alchemy of Souls" },
+    "originalTitle": "환혼",
+    "category": "dorama",
+    "country": { "pt": "Coreia do Sul", "en": "South Korea" },
+    "year": 2022,
+    "status": "completed",
+    "totalUnits": 30,
+    "genres": {
+      "pt": ["Fantasia", "Histórico", "Romance", "Ação"],
+      "en": ["Fantasy", "Historical", "Romance", "Action"]
+    },
+    "creator": "Lee Jae-wook, Jung So-min, Go Youn-jung, Hwang Min-hyun · tvN",
+    "synopsis": {
+      "pt": "No reino fictício de Daeho, onde jovens magos manipulam a energia do céu e da terra, uma assassina poderosa cuja alma ficou presa em um corpo frágil cruza o caminho de um nobre sem magia.",
+      "en": "In the fictional nation of Daeho, where young mages wield the energy of heaven and earth, a fierce assassin whose soul is trapped in a frail body crosses paths with a nobleman seeking a master."
+    },
+    "coverUrl": "https://static.tvmaze.com/uploads/images/original_untouched/609/1523773.jpg",
+    "communityScore": 4.8,
+    "links": [
+      { "label": "Netflix", "url": "https://www.netflix.com/title/81517188" }
+    ]
+  },
+  {
+    "id": "kdrama-lovely-runner",
+    "title": { "pt": "Adorável Corredora", "en": "Lovely Runner" },
+    "originalTitle": "선재 업고 튀어",
+    "category": "dorama",
+    "country": { "pt": "Coreia do Sul", "en": "South Korea" },
+    "year": 2024,
+    "status": "completed",
+    "totalUnits": 16,
+    "genres": {
+      "pt": ["Romance", "Viagem no Tempo", "Música"],
+      "en": ["Romance", "Time Travel", "Music"]
+    },
+    "creator": "Byeon Woo-seok, Kim Hye-yoon · tvN",
+    "synopsis": {
+      "pt": "Devastada pela perda repentina de seu ídolo Ryu Sun-jae, Im Sol viaja misteriosamente 15 anos no passado e tenta mudar o destino de ambos enquanto descobre segredos guardados desde o ensino médio.",
+      "en": "Devastated by the sudden loss of her beloved idol Ryu Sun-jae, Im Sol mysteriously travels 15 years back in time and fights to rewrite both of their fates."
+    },
+    "coverUrl": "https://static.tvmaze.com/uploads/images/original_untouched/510/1276542.jpg",
+    "communityScore": 4.9,
+    "links": [
+      { "label": "Viki", "url": "https://www.viki.com/tv/40466c-lovely-runner" }
+    ]
+  },
+  {
+    "id": "kdrama-twenty-five",
+    "title": { "pt": "Vinte e Cinco, Vinte e Um", "en": "Twenty-Five Twenty-One" },
+    "originalTitle": "스물다섯 스물하나",
+    "category": "dorama",
+    "country": { "pt": "Coreia do Sul", "en": "South Korea" },
+    "year": 2022,
+    "status": "completed",
+    "totalUnits": 16,
+    "genres": {
+      "pt": ["Juventude", "Esporte", "Romance", "Drama"],
+      "en": ["Youth", "Sports", "Romance", "Drama"]
+    },
+    "creator": "Kim Tae-ri, Nam Joo-hyuk, Bona · tvN",
+    "synopsis": {
+      "pt": "Em meio à crise financeira de 1998 na Coreia, uma esgrimista destemida e um jovem tentando reconstruir a vida da família vivem um verão inesquecível de amizade, sonhos e amadurecimento.",
+      "en": "Set during South Korea's 1998 financial crisis, a fearless teen fencer and a hardworking young man rebuilding his life share an unforgettable journey of dreams, friendship, and first love."
+    },
+    "coverUrl": "https://static.tvmaze.com/uploads/images/original_untouched/390/977086.jpg",
+    "communityScore": 4.8,
+    "links": [
+      { "label": "Netflix", "url": "https://www.netflix.com/title/81517168" }
+    ]
+  },
+  {
+    "id": "cdrama-untamed",
+    "title": { "pt": "O Indomável", "en": "The Untamed" },
+    "originalTitle": "陈情令",
+    "category": "dorama",
+    "country": { "pt": "China", "en": "China" },
+    "year": 2019,
+    "status": "completed",
+    "totalUnits": 50,
+    "genres": {
+      "pt": ["Wuxia", "Fantasia", "Mistério", "Histórico"],
+      "en": ["Wuxia", "Fantasy", "Mystery", "Historical"]
+    },
+    "creator": "Xiao Zhan, Wang Yibo · Tencent Video",
+    "synopsis": {
+      "pt": "Dezesseis anos após sua morte, o cultivador rebelde Wei Wuxian retorna em outro corpo e reencontra o disciplinado Lan Wangji para desvendar uma conspiração que abalou os cinco grandes clãs.",
+      "en": "Sixteen years after his tragic death, rebellious cultivator Wei Wuxian returns in another body and reunites with steadfast Lan Wangji to uncover a conspiracy shaking the five great clans."
+    },
+    "coverUrl": "https://static.tvmaze.com/uploads/images/original_untouched/236/592104.jpg",
+    "communityScore": 4.9,
+    "links": [
+      { "label": "Viki", "url": "https://www.viki.com/tv/36657c-the-untamed" },
+      { "label": "WeTV", "url": "https://wetv.vip/" }
+    ]
+  },
+  {
+    "id": "cdrama-hidden-love",
+    "title": { "pt": "Amor Oculto", "en": "Hidden Love" },
+    "originalTitle": "偷偷藏不住",
+    "category": "dorama",
+    "country": { "pt": "China", "en": "China" },
+    "year": 2023,
+    "status": "completed",
+    "totalUnits": 25,
+    "genres": {
+      "pt": ["Romance", "Slice of Life", "Juventude"],
+      "en": ["Romance", "Slice of Life", "Youth"]
+    },
+    "creator": "Zhao Lusi, Chen Zheyuan · Youku",
+    "synopsis": {
+      "pt": "Sang Zhi nutre desde a adolescência uma paixão secreta por Duan Jiaxu, o amigo mais velho de seu irmão. Anos depois, na universidade, o reencontro transforma o carinho silencioso em uma história doce e acolhedora.",
+      "en": "Sang Zhi has harbored a secret crush on her older brother's friend Duan Jiaxu since her school days. Years later in university, their reunion turns quiet affection into a warm, tender romance."
+    },
+    "coverUrl": "https://static.tvmaze.com/uploads/images/original_untouched/465/1164886.jpg",
+    "communityScore": 4.7,
+    "links": [
+      { "label": "Netflix", "url": "https://www.netflix.com/title/81705641" },
+      { "label": "Youku", "url": "https://www.youku.tv/" }
+    ]
+  },
+  {
+    "id": "jdrama-alice-in-borderland",
+    "title": { "pt": "Alice in Borderland", "en": "Alice in Borderland" },
+    "originalTitle": "今際の国のアリス",
+    "category": "dorama",
+    "country": { "pt": "Japão", "en": "Japan" },
+    "year": 2020,
+    "status": "completed",
+    "totalUnits": 16,
+    "genres": {
+      "pt": ["Suspense", "Ficção Científica", "Ação"],
+      "en": ["Thriller", "Sci-Fi", "Action"]
+    },
+    "creator": "Kento Yamazaki, Tao Tsuchiya · Shinsuke Sato",
+    "synopsis": {
+      "pt": "Arisu e seus amigos são subitamente transportados para uma Tóquio deserta onde precisam sobreviver a jogos mortais classificados por naipes de baralho para renovar seus vistos de vida.",
+      "en": "Arisu and his friends find themselves trapped in an emptied-out Tokyo where survival depends on beating deadly games categorized by playing-card suits."
+    },
+    "coverUrl": "https://static.tvmaze.com/uploads/images/original_untouched/589/1473249.jpg",
+    "communityScore": 4.7,
+    "links": [
+      { "label": "Netflix", "url": "https://www.netflix.com/title/80200575" }
+    ]
+  },
+  {
+    "id": "jdrama-first-love",
+    "title": { "pt": "Primeiro Amor (First Love)", "en": "First Love" },
+    "originalTitle": "First Love 初恋",
+    "category": "dorama",
+    "country": { "pt": "Japão", "en": "Japan" },
+    "year": 2022,
+    "status": "completed",
+    "totalUnits": 9,
+    "genres": {
+      "pt": ["Romance", "Drama", "Música"],
+      "en": ["Romance", "Drama", "Music"]
+    },
+    "creator": "Hikari Mitsushima, Takeru Satoh · Yuri Kanchiku",
+    "synopsis": {
+      "pt": "Inspirado nas canções icônicas de Hikaru Utada, acompanha duas décadas da história de Yae e Harumichi em Hokkaido — separados pelo destino, mas unidos pelas memórias do primeiro amor.",
+      "en": "Inspired by Hikaru Utada's iconic songs, this sweeping Hokkaido romance spans two decades following Yae and Harumichi as fate separates and draws them back together."
+    },
+    "coverUrl": "https://static.tvmaze.com/uploads/images/original_untouched/435/1087885.jpg",
+    "communityScore": 4.8,
+    "links": [
+      { "label": "Netflix", "url": "https://www.netflix.com/title/81137509" }
+    ]
+  },
+  {
+    "id": "anime-frieren",
+    "title": { "pt": "Frieren e a Jornada para o Além", "en": "Frieren: Beyond Journey's End" },
+    "originalTitle": "葬送のフリーレン",
+    "category": "anime",
+    "country": { "pt": "Japão", "en": "Japan" },
+    "year": 2023,
+    "status": "ongoing",
+    "totalUnits": 28,
+    "genres": {
+      "pt": ["Fantasia", "Aventura", "Drama"],
+      "en": ["Fantasy", "Adventure", "Drama"]
+    },
+    "creator": "Madhouse · Kanehito Yamada & Tsukasa Abe",
+    "synopsis": {
+      "pt": "Após derrotar o Rei Demônio ao lado de seus companheiros, a maga elfa Frieren percebe o quão breve é a vida humana e parte em uma jornada contemplativa para compreender melhor as pessoas que amou.",
+      "en": "After defeating the Demon King with her party, elven mage Frieren confronts the fleeting nature of human life and embarks on a poignant journey to truly understand the companions she cherished."
+    },
+    "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx154587-qQTzQnEJJ3oB.jpg",
+    "communityScore": 5.0,
+    "links": [
+      { "label": "Crunchyroll", "url": "https://www.crunchyroll.com/series/GG5H5XQX4/frieren-beyond-journeys-end" },
+      { "label": "AniList", "url": "https://anilist.co/anime/154587" }
+    ]
+  },
+  {
+    "id": "anime-apothecary",
+    "title": { "pt": "Diários de uma Apotecária", "en": "The Apothecary Diaries" },
+    "originalTitle": "薬屋のひとりごと",
+    "category": "anime",
+    "country": { "pt": "Japão", "en": "Japan" },
+    "year": 2023,
+    "status": "ongoing",
+    "totalUnits": 24,
+    "genres": {
+      "pt": ["Mistério", "Histórico", "Drama"],
+      "en": ["Mystery", "Historical", "Drama"]
+    },
+    "creator": "OLM & TOHO animation · Natsu Hyuga",
+    "synopsis": {
+      "pt": "Maomao, uma jovem farmacêutica fascinada por venenos e ervas medicinais, é levada para servir no palácio imperial, onde sua sagacidade logo chama a atenção do enigmático Jinshi.",
+      "en": "Maomao, a sharp-witted apothecary obsessed with poisons and medicine, is whisked into the imperial court where her knack for solving palace mysteries draws the attention of the enigmatic Jinshi."
+    },
+    "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx161645-QLbzHXiYRgV2.jpg",
+    "communityScore": 4.9,
+    "links": [
+      { "label": "Crunchyroll", "url": "https://www.crunchyroll.com/series/G3KHEVDJ7/the-apothecary-diaries" },
+      { "label": "AniList", "url": "https://anilist.co/anime/161645" }
+    ]
+  },
+  {
+    "id": "anime-your-name",
+    "title": { "pt": "Your Name (Kimi no Na wa)", "en": "Your Name." },
+    "originalTitle": "君の名は。",
+    "category": "anime",
+    "country": { "pt": "Japão", "en": "Japan" },
+    "year": 2016,
+    "status": "completed",
+    "totalUnits": 1,
+    "genres": {
+      "pt": ["Romance", "Sobrenatural", "Drama"],
+      "en": ["Romance", "Supernatural", "Drama"]
+    },
+    "creator": "Makoto Shinkai · CoMix Wave Films",
+    "synopsis": {
+      "pt": "Mitsuha, de uma cidadezinha nas montanhas, e Taki, de Tóquio, começam a trocar de corpo misteriosamente durante o sono, criando um vínculo profundo antes da passagem de um cometa raro.",
+      "en": "Mitsuha, a rural high-school girl, and Taki, a Tokyo teenager, begin inexplicably swapping bodies in their dreams, forging an unforgettable bond ahead of a rare comet's arrival."
+    },
+    "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx21519-SUo3ZQuCbYhJ.png",
+    "communityScore": 4.9,
+    "links": [
+      { "label": "Crunchyroll", "url": "https://www.crunchyroll.com/" },
+      { "label": "AniList", "url": "https://anilist.co/anime/21519" }
+    ]
+  },
+  {
+    "id": "anime-jujutsu",
+    "title": { "pt": "Jujutsu Kaisen", "en": "Jujutsu Kaisen" },
+    "originalTitle": "呪術廻戦",
+    "category": "anime",
+    "country": { "pt": "Japão", "en": "Japan" },
+    "year": 2020,
+    "status": "ongoing",
+    "totalUnits": 47,
+    "genres": {
+      "pt": ["Ação", "Sobrenatural", "Fantasia Sombria"],
+      "en": ["Action", "Supernatural", "Dark Fantasy"]
+    },
+    "creator": "MAPPA · Gege Akutami",
+    "synopsis": {
+      "pt": "Para salvar seus colegas de maldições mortais, Yuji Itadori engole um talismã amaldiçoado e passa a dividir o corpo com o Rei das Maldições, ingressando na Escola Técnica de Jujutsu de Tóquio.",
+      "en": "To save his friends from deadly curses, Yuji Itadori swallows a cursed talisman and becomes host to the King of Curses, enrolling in Tokyo Jujutsu High."
+    },
+    "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx113415-LHBAeoZDIsnF.jpg",
+    "communityScore": 4.8,
+    "links": [
+      { "label": "Crunchyroll", "url": "https://www.crunchyroll.com/series/GRDV0019R/jujutsu-kaisen" },
+      { "label": "AniList", "url": "https://anilist.co/anime/113415" }
+    ]
+  },
+  {
+    "id": "manhwa-solo-leveling",
+    "title": { "pt": "Solo Leveling", "en": "Solo Leveling" },
+    "originalTitle": "나 혼자만 레벨업",
+    "category": "manhwa",
+    "country": { "pt": "Coreia do Sul", "en": "South Korea" },
+    "year": 2018,
+    "status": "completed",
+    "totalUnits": 200,
+    "genres": {
+      "pt": ["Ação", "Fantasia", "Aventura"],
+      "en": ["Action", "Fantasy", "Adventure"]
+    },
+    "creator": "Chugong · DUBU (REDICE Studio)",
+    "synopsis": {
+      "pt": "Conhecido como o caçador mais fraco da humanidade, Sung Jinwoo sobrevive a uma masmorra dupla secreta e desperta um Sistema único que lhe permite subir de nível sem limites.",
+      "en": "Once known as humanity's weakest hunter, Sung Jinwoo survives a hidden double dungeon and awakens a mysterious System that allows him to level up without limits."
+    },
+    "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx105398-b673Vt5ZSuz3.jpg",
+    "mangadexId": "32d76d19-8a05-4db0-9fc2-e0b0648fe9d0",
+    "communityScore": 4.9,
+    "links": [
+      { "label": "Tapas", "url": "https://tapas.io/series/solo-leveling-comic/info" },
+      { "label": "MangaDex", "url": "https://mangadex.org/title/32d76d19-8a05-4db0-9fc2-e0b0648fe9d0" }
+    ]
+  },
+  {
+    "id": "manhwa-omniscient-reader",
+    "title": { "pt": "Leitor Onisciente", "en": "Omniscient Reader's Viewpoint" },
+    "originalTitle": "전지적 독자 시점",
+    "category": "manhwa",
+    "country": { "pt": "Coreia do Sul", "en": "South Korea" },
+    "year": 2020,
+    "status": "ongoing",
+    "totalUnits": 240,
+    "genres": {
+      "pt": ["Fantasia", "Ação", "Apocalíptico"],
+      "en": ["Fantasy", "Action", "Apocalyptic"]
+    },
+    "creator": "singNsong · Sleepy-C (REDICE Studio)",
+    "synopsis": {
+      "pt": "Kim Dokja é o único leitor que chegou ao final de uma webnovel obscura de 3.149 capítulos. No instante em que a história vira realidade, somente ele conhece o desfecho do mundo.",
+      "en": "Kim Dokja is the sole reader who finished an obscure 3,149-chapter webnovel. The moment its apocalyptic plot becomes reality, only he knows how the world ends."
+    },
+    "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx119257-Pi21aq3ey9GG.jpg",
+    "mangadexId": "46392cb3-a0f8-42e4-b2ac-b89637df56d9",
+    "communityScore": 4.9,
+    "links": [
+      { "label": "WEBTOON", "url": "https://www.webtoons.com/en/action/omniscient-reader/list?title_no=2154" },
+      { "label": "MangaDex", "url": "https://mangadex.org/title/46392cb3-a0f8-42e4-b2ac-b89637df56d9" }
+    ]
+  },
+  {
+    "id": "manhwa-who-made-me-a-princess",
+    "title": { "pt": "Quem Me Fez Uma Princesa", "en": "Who Made Me a Princess" },
+    "originalTitle": "어느 날 공주가 되어버렸다",
+    "category": "manhwa",
+    "country": { "pt": "Coreia do Sul", "en": "South Korea" },
+    "year": 2017,
+    "status": "completed",
+    "totalUnits": 125,
+    "genres": {
+      "pt": ["Fantasia", "Romance", "Isekai", "Realeza"],
+      "en": ["Fantasy", "Romance", "Isekai", "Royalty"]
+    },
+    "creator": "Plutus · Spoon",
+    "synopsis": {
+      "pt": "Reencarnada como a princesa Athanasia de um romance trágico, ela precisa conquistar o coração de seu pai, o imperador frio Claude, para reescrever o destino fatal que a aguardava.",
+      "en": "Reborn as Princess Athanasia from a tragic novel, she must win over her cold-hearted emperor father Claude to rewrite the grim fate awaiting her."
+    },
+    "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx107521-M4x3AUb7UGIM.png",
+    "mangadexId": "722a45c0-5e55-40f2-929b-ff69b0989edb",
+    "communityScore": 4.8,
+    "links": [
+      { "label": "Tapas", "url": "https://tapas.io/series/who-made-me-a-princess/info" },
+      { "label": "MangaDex", "url": "https://mangadex.org/title/722a45c0-5e55-40f2-929b-ff69b0989edb" }
+    ]
+  },
+  {
+    "id": "manga-frieren",
+    "title": { "pt": "Frieren (Mangá)", "en": "Frieren: Beyond Journey's End (Manga)" },
+    "originalTitle": "葬送のフリーレン",
+    "category": "manga",
+    "country": { "pt": "Japão", "en": "Japan" },
+    "year": 2020,
+    "status": "ongoing",
+    "totalUnits": 140,
+    "genres": {
+      "pt": ["Fantasia", "Aventura", "Slice of Life"],
+      "en": ["Fantasy", "Adventure", "Slice of Life"]
+    },
+    "creator": "Kanehito Yamada · Tsukasa Abe",
+    "synopsis": {
+      "pt": "O mangá premiado que acompanha a elfa Frieren, sua aprendiz Fern e o guerreiro Stark em uma travessia melancólica e delicada rumo às terras do norte.",
+      "en": "The award-winning manga following elven mage Frieren, her apprentice Fern, and warrior Stark on a gentle, bittersweet pilgrimage north."
+    },
+    "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx118586-CXKgWikBFQgS.jpg",
+    "mangadexId": "b0b721ff-c388-4486-aa0f-c2b0bb321512",
+    "communityScore": 4.9,
+    "links": [
+      { "label": "VIZ Media", "url": "https://www.viz.com/frieren-beyond-journeys-end" },
+      { "label": "MangaDex", "url": "https://mangadex.org/title/b0b721ff-c388-4486-aa0f-c2b0bb321512" }
+    ]
+  },
+  {
+    "id": "manhua-heaven-official",
+    "title": { "pt": "A Bênção do Oficial Celestial", "en": "Heaven Official's Blessing" },
+    "originalTitle": "天官赐福",
+    "category": "manhua",
+    "country": { "pt": "China", "en": "China" },
+    "year": 2019,
+    "status": "ongoing",
+    "totalUnits": 101,
+    "genres": {
+      "pt": ["Xianxia", "Fantasia", "Romance", "Mistério"],
+      "en": ["Xianxia", "Fantasy", "Romance", "Mystery"]
+    },
+    "creator": "Mo Xiang Tong Xiu · STARember",
+    "synopsis": {
+      "pt": "Xie Lian, príncipe herdeiro que ascendeu aos céus pela terceira vez após 800 anos de exílio, cruza o caminho de Hua Cheng, o temido Rei Fantasma, em uma obra com arte deslumbrante.",
+      "en": "Xie Lian, a fallen crown prince who ascends to the heavens for a third time after 800 years, crosses paths with the enigmatic Ghost King Hua Cheng in this stunningly illustrated manhua."
+    },
+    "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx112275-fh0u5cH2qB5b.jpg",
+    "mangadexId": "6702b8fd-2b11-466c-9fd7-1d96361b874d",
+    "communityScore": 4.9,
+    "links": [
+      { "label": "Bilibili Comics", "url": "https://www.bilibilicomics.com/" },
+      { "label": "MangaDex", "url": "https://mangadex.org/title/6702b8fd-2b11-466c-9fd7-1d96361b874d" }
+    ]
+  }
+]

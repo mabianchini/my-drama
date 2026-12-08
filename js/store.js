@@ -14,6 +14,8 @@
       enabled: {
         anilist: true,
         jikan: true,
+        kitsu: true,
+        mangaupdates: true,
         tvmaze: true,
         mangadex: true,
         tmdb: true
